@@ -1,0 +1,39 @@
+{
+  "folders": [
+    {
+      "name": "TWSBR-Identification (firmware)",
+      "path": "."
+    },
+    {
+      "name": "MATLAB (offline identification)",
+      "path": "../../MATLAB"
+    },
+    {
+      "name": "Testing-TWSBR (reference, read-only)",
+      "path": "../Testing-TWSBR"
+    }
+  ],
+  "settings": {
+    "files.readonlyInclude": {
+      "**/Testing-TWSBR/**": true
+    },
+    "search.exclude": {
+      "**/build": true
+    },
+    "files.watcherExclude": {
+      "**/build/**": true
+    },
+    "idf.extensionActivationMode": "always",
+    "cmake.configureOnOpen": false,
+    "cmake.configureOnEdit": false,
+    "cmake.automaticReconfigure": false,
+    "cmake.autoSelectActiveFolder": false
+  },
+  "extensions": {
+    "recommendations": [
+      "espressif.esp-idf-extension",
+      "ms-vscode.cpptools",
+      "mathworks.language-matlab"
+    ]
+  }
+}
